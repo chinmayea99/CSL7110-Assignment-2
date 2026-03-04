@@ -2,7 +2,7 @@
 
 **Name:** Chinmaye A
 **Roll Number:** M25DE1027
-**Course:** CSL7110 — Data Mining
+**Course:** CSL7110 Machine Learning With Big Data
 
 ---
 
